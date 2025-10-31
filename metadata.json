@@ -1,0 +1,5 @@
+{
+  "name": "Racaca Otomodif Machine 1.0",
+  "description": "A visual mockup tool for car and motorcycle modifications. Users can upload an image of their vehicle and a style reference to see how a new part or paint job would look before purchasing.",
+  "requestFramePermissions": []
+}
